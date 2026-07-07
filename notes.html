@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anotações — 日本語道</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <nav class="site-nav">
+    <a class="brand" href="index.html">日本語道 <small>NIHONGO-DOU</small></a>
+    <div class="links">
+      <a href="index.html">Vídeos</a>
+      <a href="notes.html" class="active">Anotações</a>
+    </div>
+  </nav>
+
+  <div class="board-toolbar">
+    <button id="add-note">+ Nova nota</button>
+    <div class="color-swatches" id="color-swatches" aria-label="Cor da nota">
+      <div class="swatch selected" data-color="#efc3ce" style="background:#efc3ce"></div>
+      <div class="swatch" data-color="#a9c9a4" style="background:#a9c9a4"></div>
+      <div class="swatch" data-color="#c7d3ea" style="background:#c7d3ea"></div>
+      <div class="swatch" data-color="#f6e2b3" style="background:#f6e2b3"></div>
+      <div class="swatch" data-color="#fffdf8" style="background:#fffdf8"></div>
+    </div>
+    <button id="reset-view">Centralizar</button>
+    <div class="zoom-controls">
+      <button id="zoom-out">−</button>
+      <span id="zoom-label">100%</span>
+      <button id="zoom-in">+</button>
+    </div>
+  </div>
+
+  <div class="board-viewport" id="viewport">
+    <div class="board-canvas" id="canvas"></div>
+    <div class="empty-state" id="empty-state">
+      quadro vazio — clique em "+ Nova nota" ou dê um duplo-clique aqui
+    </div>
+  </div>
+
+  <script src="js/notes.js"></script>
+</body>
+</html>
